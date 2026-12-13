@@ -1,5 +1,5 @@
 
-"""Save and load MediStock data as JSON."""
+"""Save and load Uwezo Bora data as JSON."""
 
 import json
 import os
@@ -11,7 +11,7 @@ from sale import Sale
 
 DATA_FILE = os.path.join(
     os.path.dirname(os.path.abspath(__file__)),
-    "medistock_data.json"
+    "uwezo-bora_data.json"
 )
 
 

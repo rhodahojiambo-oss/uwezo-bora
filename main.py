@@ -1,5 +1,5 @@
 
-"""Command-line interface for MediStock."""
+"""Command-line interface for Uwezo Bora."""
 
 import math
 from datetime import date
@@ -9,7 +9,7 @@ from storage import load_data, save_data
 
 
 MENU = """
-========== MediStock ==========
+========== Uwezo Bora ==========
 1. Add / Update Drug
 2. View Inventory
 3. Search Drug
@@ -223,7 +223,7 @@ ACTIONS = {
 
 
 def main():
-    """Start and control the MediStock application."""
+    """Start and control the Uwezo Bora application."""
 
     try:
         system = load_data()
@@ -240,7 +240,7 @@ def main():
         print(f"Unable to access the data file: {error}")
         return
 
-    print("Welcome to MediStock.")
+    print("Welcome to Uwezo Bora.")
 
     while True:
         try:

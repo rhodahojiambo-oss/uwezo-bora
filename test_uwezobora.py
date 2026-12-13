@@ -1,8 +1,8 @@
 
-"""Tests for MediStock storage and menu functions.
+"""Tests for Uwezo Bora storage and menu functions.
 
 Run using:
-python -m unittest test_uwezobora -v
+python -m unittest test_uwezo-bora -v
 """
 
 import json
