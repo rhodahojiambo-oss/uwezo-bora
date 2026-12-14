@@ -5,7 +5,7 @@ class Drug:
     """Represents a single medicine product in the Uwezo Bora pharmacy inventory."""
 
     def __init__(self, drug_id, name, category, quantity, price, expiry_date):
-        self.drug_id = drug_id
+        self.drug_id = str(drug_id)
         self.name = name
         self.category = category
         self.quantity = quantity
@@ -34,6 +34,10 @@ class Drug:
             self.quantity -= amount
             return True
         return False
+
+    def display_details(self):
+        """Prints formatted drug details."""
+        print(self)
 
     def to_dict(self):
         """Serializes the Drug object into a dictionary for JSON storage."""
@@ -64,11 +68,3 @@ class Drug:
             f"Qty: {self.quantity} | Price: KES {self.price:.2f} | "
             f"Expiry: {self.expiry_date}"
         )
-
-
-if __name__ == "__main__":
-    sample = Drug(1, "Flugone 500mg", "Painkiller", 180, 10.00, "2027-09-15")
-    print("Testing Drug class:")
-    print(sample)
-    print("Low stock?", sample.is_low_stock())
-    print("Expired?", sample.is_expired())
